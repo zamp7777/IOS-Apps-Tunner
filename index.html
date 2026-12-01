@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b12"><title>IOS Apps Tunner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">✦</span><span>IOS Apps <b>Tunner</b></span></a>
+      <button class="avatar" aria-label="Perfil">IT</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="live-dot"></span> CURADORIA PREMIUM</div>
+        <h1>Seu próximo app<br><span>começa aqui.</span></h1>
+        <p>Descubra apps, utilitários e personalizações selecionados pela comunidade.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#catalog">Explorar catálogo <span>↗</span></a><button class="quiet-btn" id="premiumTop">Ver Premium</button></div>
+        <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      </section>
+      <section class="section-head" id="catalog">
+        <div><div class="eyebrow">BIBLIOTECA</div><h2>Explore novidades</h2></div>
+        <span class="count" id="resultCount">06 itens</span>
+      </section>
+      <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar apps, categorias..." aria-label="Buscar apps"></div>
+      <nav class="chips" id="categories" aria-label="Categorias"></nav>
+      <section class="catalog-grid" id="appGrid"></section>
+      <section class="premium-card" id="premium">
+        <div class="premium-icon">✧</div><div class="eyebrow">IOS APPS TUNNER+</div>
+        <h2>Uma experiência<br>mais exclusiva.</h2>
+        <p>Salve coleções, acompanhe atualizações e receba curadoria especial. Assinatura ilustrativa — pagamentos ainda não estão conectados.</p>
+        <button class="primary-btn" id="premiumButton">Conhecer benefícios <span>↗</span></button>
+      </section>
+      <footer><span class="brand-mark">✦</span><b>IOS Apps Tunner</b><span>Catálogo independente · 2026</span></footer>
+    </main>
+  </div>
+  <dialog id="detailDialog"><button class="close" id="closeDialog" aria-label="Fechar">×</button><div id="detailContent"></div></dialog>
+  <dialog id="premiumDialog"><button class="close" id="closePremium" aria-label="Fechar">×</button><div class="modal-symbol">✧</div><div class="eyebrow">TUNNER+</div><h2>Premium, sem complicação.</h2><p>Esta demonstração apresenta a experiência premium. Para lançar, conecte um provedor de pagamentos e publique termos, política de privacidade e suporte.</p><ul><li>Listas e coleções pessoais</li><li>Alertas de atualização</li><li>Curadoria editorial</li></ul><button class="primary-btn full" id="premiumOk">Entendi</button></dialog>
+  <script src="catalog.js"></script><script src="app.js"></script>
+</body></html>
